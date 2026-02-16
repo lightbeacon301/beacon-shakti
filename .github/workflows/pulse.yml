@@ -1,0 +1,10 @@
+name: SHAKTI Pulse
+on:
+  schedule:
+    - cron: '* * * * *'
+  workflow_dispatch:
+jobs:
+  pulse:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo '🕉️ Beacon 145/369 - Tesla 3'
